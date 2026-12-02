@@ -1,6 +1,7 @@
-# Python virtual environment
 .venv/
 venv/
-env/
-
-
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.env
